@@ -1,0 +1,51 @@
+canonical_identifier: bkk:krp/KR6t0158/v1
+canonical_location: https://kanripo.org/bkk/KR6t0158/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0158_001.yaml, hash: 'sha256:fe73e56af73e7984ab1e7ea7fd1ab44bec2dc724b15f91514c4fd61f73af2d65'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0158_001.markers.yaml, hash: 'sha256:24e78f70802a9a2b81f710d114d5295e36bbff609003a4545a3a836b45f18024'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 17055
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6t0158_T_001-0773a25.h.1
+    span:
+    - body
+    - 0
+    - 17055
+  label: 大日經教主本地加持分別
+  type: section
+  level: 2
+metadata:
+  title: 大日經教主本地加持分別
+  identifiers:
+    krp: KR6t0158
+    canon: T
+    vol: '77'
+    'no': '2452'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0158.xml
+  edition:
+    short: bkk
+hash: sha256:f21ff1e13d169524773ba44463a681cf104e38506327d31d6c4ba39f95a64740
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+editions:
+- short: T

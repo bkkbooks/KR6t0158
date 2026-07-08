@@ -1,0 +1,46 @@
+canonical_identifier: bkk:krp/KR6t0158/T/v1
+canonical_location: https://kanripo.org/bkk/KR6t0158/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0158_001-T.yaml, hash: 'sha256:83450ecab0bea608a4319fe39aa0d01e35e2d4f4f91a06909860763fafff4d96'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0158_001-T.markers.yaml, hash: 'sha256:cd3ecc711306462ab564f094d40558e3ff83e65722bc0f1cd836a10c9f3caa38'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 17055
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6t0158_T_001-0773a25.h.1
+    span:
+    - body
+    - 0
+    - 17055
+  label: 大日經教主本地加持分別
+  type: section
+  level: 2
+metadata:
+  title: 大日經教主本地加持分別
+  identifiers:
+    krp: KR6t0158
+    canon: T
+    vol: '77'
+    'no': '2452'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0158.xml
+  edition:
+    short: T
+hash: sha256:53aeca88a8d8b28bc6ec2856d18031fd730e344bed1adecde388fa44a71ebd4a
